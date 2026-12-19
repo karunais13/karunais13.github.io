@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karunaiswaran Sivaguru — Engineering Manager, Web · Mobile · AI</title>
+<meta name="description" content="Engineering manager who builds and ships production AI, multi-country web & mobile platforms, and SAP integrations. Kuala Lumpur, Malaysia.">
+<meta property="og:title" content="Karunaiswaran Sivaguru — Engineering Manager, Web · Mobile · AI">
+<meta property="og:description" content="35+ products since 2018 · 6 AI solutions to production in ~6 months · platforms in 10 countries · team lead.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230f766e%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2234%22 fill=%22white%22 text-anchor=%22middle%22%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1720; --ink-2:#3a4654; --ink-3:#6b7785; --line:#e3e7ec; --paper:#fbfaf7; --card:#ffffff;
+  --accent:#0f766e; --accent-2:#14b8a6; --accent-soft:#e6f4f2; --warm:#c2410c;
+  --radius:14px; --max:1120px;
+}
+@media (prefers-color-scheme: dark){
+  :root{--ink:#eef2f5; --ink-2:#c3ccd5; --ink-3:#8b97a3; --line:#25303b; --paper:#0d1217; --card:#131a21; --accent:#2dd4bf; --accent-2:#5eead4; --accent-soft:#11302d; --warm:#fb923c;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.82rem}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{font-family:"Space Grotesk";font-weight:700;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--ink-2);font-size:.92rem}
+@media (max-width:760px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:88px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:600;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px var(--accent-soft)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);margin:18px 0 18px;max-width:16ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.18rem;color:var(--ink-2);max-width:62ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.meta{margin-top:26px;color:var(--ink-3);font-size:.92rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:8px 0 24px}
+.stat{background:var(--card);padding:22px 22px 20px}
+.stat b{display:block;font-family:"Space Grotesk";font-size:2rem;letter-spacing:-.03em}
+.stat span{color:var(--ink-3);font-size:.9rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:240px 1fr;gap:32px;margin-bottom:36px}
+.sec-head .num{color:var(--ink-3)}
+.sec-head h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+.sec-head p{color:var(--ink-2);margin:10px 0 0;max-width:64ch}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr;gap:8px}}
+
+/* project cards */
+.project{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:start;padding:36px 0;border-bottom:1px dashed var(--line)}
+.project:last-child{border-bottom:0}
+.project.flip .shot{order:2}
+@media (max-width:900px){.project{grid-template-columns:1fr}.project.flip .shot{order:0}}
+.shot{border-radius:12px;border:1px solid var(--line);overflow:hidden;background:var(--card);box-shadow:0 18px 40px -24px rgba(15,23,32,.35);cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto}
+.shot.tall{max-height:460px}
+.shot.tall img{object-fit:cover;object-position:top}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px}
+.tag{font-family:"JetBrains Mono";font-size:.74rem;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.tag.role{background:transparent;border:1px solid var(--line);color:var(--ink-3)}
+.project h3{font-size:1.5rem}
+.project p{color:var(--ink-2);margin:0 0 12px}
+.kpis{display:flex;flex-wrap:wrap;gap:18px;margin:16px 0 4px}
+.kpi b{font-family:"Space Grotesk";font-size:1.35rem;display:block;color:var(--ink)}
+.kpi span{font-size:.82rem;color:var(--ink-3)}
+ul.tight{margin:6px 0 0;padding-left:18px;color:var(--ink-2)} ul.tight li{margin:4px 0}
+
+/* flow diagram */
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.flow .n{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:.84rem;color:var(--ink-2)}
+.flow .n.hl{border-color:var(--accent);color:var(--accent);font-weight:600}
+.flow .a{color:var(--ink-3)}
+
+/* grids */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:900px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h4{font-family:"Space Grotesk";font-size:1.08rem;margin:0 0 6px;display:flex;gap:8px;align-items:center}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .tag{margin-top:12px;display:inline-block}
+
+/* phones */
+.phones{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.phones figure{margin:0;flex:0 0 200px;scroll-snap-align:start}
+.phones img{width:200px;border-radius:22px;border:6px solid var(--ink);display:block;cursor:zoom-in}
+.phones figcaption{font-size:.82rem;color:var(--ink-3);text-align:center;margin-top:8px}
+
+/* timeline */
+.tl{position:relative;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.tl .item{position:relative;padding:0 0 30px}
+.tl .item::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.tl .when{font-family:"JetBrains Mono";font-size:.8rem;color:var(--ink-3)}
+.tl h4{font-family:"Space Grotesk";font-size:1.15rem;margin:2px 0 4px}
+.tl p{margin:0;color:var(--ink-2)}
+
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media (max-width:900px){.skills{grid-template-columns:repeat(2,1fr)}}
+.skills h5{margin:0 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
+.skills p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+.note{font-size:.82rem;color:var(--ink-3);margin-top:14px}
+footer{padding:64px 0 80px;border-top:1px solid var(--line)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(5,8,12,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:10px}
+/* v2 additions */
+.chart{display:grid;gap:10px;margin:6px 0 4px}
+.bar{display:grid;grid-template-columns:150px 1fr 54px;align-items:center;gap:12px;font-size:.88rem;color:var(--ink-2)}
+.bar .track{height:14px;border-radius:7px;background:var(--line);overflow:hidden}
+.bar .fill{height:100%;border-radius:7px;background:var(--accent)}
+.bar .fill.muted{background:var(--ink-3)}
+.bar b{font-family:"Space Grotesk";color:var(--ink);text-align:right}
+.principles{counter-reset:p;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:900px){.principles{grid-template-columns:1fr}}
+.principles .card{position:relative;padding-left:64px}
+.principles .card::before{counter-increment:p;content:counter(p,decimal-leading-zero);position:absolute;left:22px;top:22px;font-family:"JetBrains Mono";color:var(--accent);font-weight:500}
+table.speed{width:100%;border-collapse:collapse;font-size:.93rem}
+table.speed td,table.speed th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+table.speed th{font-weight:600;color:var(--ink-3);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+table.speed td:last-child{font-family:"Space Grotesk";font-weight:600;text-align:right;white-space:nowrap}
+.sub{font-family:"Space Grotesk";font-size:1.25rem;margin:44px 0 16px}
+.quote{border-left:3px solid var(--accent);padding:6px 0 6px 18px;color:var(--ink-2);font-size:1.08rem;margin:0 0 28px;max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.86rem;color:var(--ink-2)}
+.card .yr{font-family:"JetBrains Mono";font-size:.74rem;color:var(--ink-3);display:block;margin-bottom:4px}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--ink-2);font-size:.93rem}
+.card ul li{margin:3px 0}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Karu.</a>
+  <ul>
+    <li><a href="#ai">AI &amp; Agents</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#platform">Platforms</a></li>
+    <li><a href="#mobile">Mobile</a></li>
+    <li><a href="#infra">Infra</a></li>
+    <li><a href="#research">R&amp;D</a></li>
+    <li><a href="#freelance">Freelance</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="eyebrow">Engineering Manager · Web · Mobile · AI</span>
+  <h1>I build software teams that ship <em>production AI</em> into real business workflows.</h1>
+  <p class="lead">I'm Karunaiswaran Sivaguru (Karu). I lead web and mobile development at Nippon Paint Malaysia: a team of 8–10 engineers and designers, a microservice platform used in up to 10 countries, and the company's AI program. I still write code, and I work across architecture, SAP integration and the infrastructure underneath.</p>
+  <div class="cta">
+    <a class="btn primary" href="#ai">See the work ↓</a>
+    <a class="btn" href="assets/Karunaiswaran-Sivaguru-Resume.pdf" download>Download CV</a>
+    <a class="btn" href="https://github.com/karunais13">GitHub</a>
+  </div>
+  <div class="meta"><span>📍 Kuala Lumpur, Malaysia</span><span>10+ years in software</span><span>Open to: Lead / Senior Manager, AI &amp; Digital Solutions · Head of Engineering</span></div>
+</div></header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>6</b><span>AI solutions taken to production in ~6 months</span></div>
+    <div class="stat"><b>20k+</b><span>purchase orders processed by AI, 11k+ posted to SAP</span></div>
+    <div class="stat"><b>35+</b><span>products shipped since 2018, used in up to 10 countries</span></div>
+    <div class="stat"><b>+72%</b><span>team output with 2 fewer people</span></div>
+  </div>
+</div>
+
+<!-- AI -->
+<section id="ai"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">01 / AI &amp; agentic systems</div>
+    <div><h2>From pilot to production, on our own GPUs.</h2>
+    <p>I led the company's AI adoption. I set up and secured self-hosted LLM infrastructure (vLLM, a LiteLLM gateway, Qwen and a fine-tuned Gemma 4), so we pay no per-token subscription costs and customer data stays in-house. Then I shipped one AI product after another into sales, supply-chain, manufacturing and support workflows.</p></div>
+  </div>
+
+  <article class="project">
+    <div class="shot" data-full="assets/img/po-dashboard.webp"><img src="assets/img/po-dashboard.webp" alt="AI purchase-order processor dashboard with throughput and status charts"></div>
+    <div>
+      <h3>AI purchase-order processor</h3>
+      <div class="tagrow"><span class="tag role">Architect &amp; main developer</span><span class="tag">FastAPI</span><span class="tag">pgvector</span><span class="tag">Gemma 4 (fine-tuned)</span><span class="tag">SAP RFC</span></div>
+      <p>Dealers send purchase orders as PDFs, images, Word files or chat messages, using their own product codes. The system extracts every line and matches it to the right SAP material. A person reviews the result, and the system <strong>posts the order straight into SAP</strong>. It learns from every correction reviewers make.</p>
+      <div class="flow"><span class="n">PDF / image / text</span><span class="a">→</span><span class="n">Vision LLM + OCR</span><span class="a">→</span><span class="n hl">Hybrid matching</span><span class="a">→</span><span class="n">Human review</span><span class="a">→</span><span class="n hl">SAP order</span></div>
+      <div class="kpis">
+        <div class="kpi"><b>20k+</b><span>POs processed</span></div>
+        <div class="kpi"><b>2,000+</b><span>customers</span></div>
+        <div class="kpi"><b>62→79%</b><span>top-1 accuracy with learned memory</span></div>
+        <div class="kpi"><b>4</b><span>releases in 3 months</span></div>
+      </div>
+      <p class="note">Hybrid matching = embeddings + token index + fuzzy matching + colour/pack rules, with LLM verification and a confidence score per line. Live in Malaysia and rolled out to Indonesia.</p>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <div class="shot" data-full="assets/img/po-catalog-pipeline.webp"><img src="assets/img/po-catalog-pipeline.webp" alt="Material catalog pipeline: upload, tokens, attributes, aliases, embeddings"></div>
+    <div>
+      <h3>The catalog pipeline behind the matching</h3>
+      <div class="tagrow"><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">Synonyms</span></div>
+      <p>The catalog pipeline turns the SAP material master into something an AI can search. It indexes 19k SKUs into 150k+ lexical tokens, derives colour and product attributes, adds 15k aliases in several languages, and stores a vector for every SKU. Admins can rebuild each stage on its own. This preprocessing is what makes the matching dependable at scale.</p>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="shot" data-full="assets/img/ai-planner.webp"><img src="assets/img/ai-planner.webp" alt="AI inventory planner: staged planning checks for one SKU"></div>
+    <div>
+      <h3>AI inventory planner</h3>
+      <div class="tagrow"><span class="tag role">Took over &amp; delivered</span><span class="tag">React 19</span><span class="tag">FastAPI</span><span class="tag">LLM in a rules fence</span><span class="tag">CI: 600+ tests</span></div>
+      <p>Planners used to work through SAP stock reports of thousands of SKUs by hand for each depot. The planner starts from SAP's own planning logic, which I reverse-documented from the ABAP. An LLM then adjusts quantities <em>within strict rules</em>, taking campaigns, festive seasons and trends into account. Planners approve the plan and push it back to SAP.</p>
+      <div class="kpis">
+        <div class="kpi"><b>6 wks</b><span>Phase 1 after taking over a stalled vendor project</span></div>
+        <div class="kpi"><b>3 wks</b><span>Phase 2</span></div>
+        <div class="kpi"><b>1,000+</b><span>AI-assisted plans pushed to SAP</span></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="project flip">
+    <div class="shot tall" data-full="assets/img/ai-portal.webp"><img src="assets/img/ai-portal.webp" alt="Internal AI solutions portal"></div>
+    <div>
+      <h3>An AI portfolio, not a one-off</h3>
+      <p>Every solution sits behind one internal portal and one company sign-on:</p>
+      <ul class="tight">
+        <li><strong>AI colour matching:</strong> I productionised the data-science team's model into a multi-country app (5 countries) that batch-generates tinting recipes for 1,000+ colours. Built full-stack in about 3 weeks; now being integrated into in-store tinting machines.</li>
+        <li><strong>AI delivery-order verification:</strong> uses the fine-tuned Gemma 4 to check signed delivery orders by matching QR codes, text and stamps across about 20 depot queues.</li>
+        <li><strong>Manufacturing batch analytics:</strong> LLM root-cause analysis for batch cost, quality and yield exceptions. In production in about 2 months.</li>
+        <li><strong>AI specification builder:</strong> I took over a stalled vendor project, defined the architecture, and handed it to my team, who shipped 2 phases.</li>
+        <li><strong>Live sales dashboard:</strong> rebuilt from hard-coded reports to live SAP data.</li>
+      </ul>
+    </div>
+  </article>
+
+  <div class="grid3" style="margin-top:28px">
+    <div class="card"><h4>🤖 AI debug bots</h4><p>Support engineers ask plain-language questions such as "why can't this dealer log in?". The agent investigates live data through MCP tools, reads the app's source code and replies with the evidence. Guardrails are enforced in code and actions need approval. The first bot was built in 2 days.</p><span class="tag">Agents · MCP · Qwen</span></div>
+    <div class="card"><h4>💬 WhatsApp support agent</h4><p>Handles customer chats in 4 languages. It answers how-to questions, collects missing details and raises Jira tickets, then relays staff replies back to WhatsApp. Every LLM call, tool call and Jira action is logged.</p><span class="tag">Human-in-the-loop</span></div>
+    <div class="card"><h4>🔌 MCP servers for 6 systems</h4><p>Five read-only MCP servers (up to 10 countries each) built to my own playbook in one week, plus SAP RFC tools for AI agents. The same servers plug straight into Claude Code.</p><span class="tag">Model Context Protocol</span></div>
+    <div class="card"><h4>☁️ Cloud ops agent</h4><p>A read-only chat assistant over cloud inventory, cost and security. It runs on a local model, blocks 44 write actions and logs every call.</p><span class="tag">Guardrails</span></div>
+    <div class="card"><h4>🧭 Agentic delivery pipeline</h4><p>In progress: an agreed requirement becomes a Jira epic and stories, merged PRs are stored as evidence, and the agent drafts the app's documentation updates for a developer and the business owner to approve.</p><span class="tag">SDLC automation</span></div>
+    <div class="card"><h4>⚡ LLM capacity planning</h4><p>Load-tested our self-hosted cluster: 100 concurrent requests with 100% success at about 270 tokens/s. Also moved the GPU server between cloud accounts and verified it with A/B tests.</p><span class="tag">vLLM · LiteLLM</span></div>
+  </div>
+</div></section>
+
+<!-- LEADERSHIP -->
+<section id="leadership"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">02 / Leadership &amp; delivery</div>
+    <div><h2>More delivered, by a smaller team.</h2>
+    <p>I manage 8 people (10 at peak) across backend, frontend, mobile, UI/UX and support. I run the planning, the stakeholders and the delivery, and I still complete roughly a quarter of the team's tasks myself. In my 2026 review, management rated me <strong>5.6 out of 6</strong>, with the AI program rated <strong>"Exceptional" (6/6)</strong>.</p></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>40</b><span>projects run in parallel in one year</span></div>
+    <div class="stat"><b>283</b><span>tracked work items: 54% new features, 14% bug fixes</span></div>
+    <div class="stat"><b>2–9 wks</b><span>from first listing to delivery</span></div>
+    <div class="stat"><b>0</b><span>projects stalled when 2 developers left</span></div>
+  </div>
+
+  <div class="grid2" style="margin-top:8px">
+    <div class="card">
+      <h4>📈 Workload went up while headcount went down</h4>
+      <p style="margin-bottom:14px">Open work items per fortnightly operations meeting, counted from 28 sets of minutes:</p>
+      <div class="chart">
+        <div class="bar"><span>Sep–Oct 2025</span><div class="track"><div class="fill muted" style="width:45%"></div></div><b>15</b></div>
+        <div class="bar"><span>Nov 2025–Oct 2026</span><div class="track"><div class="fill" style="width:78%"></div></div><b>25.8</b></div>
+        <div class="bar"><span>Peak (Mar 2026)</span><div class="track"><div class="fill" style="width:100%"></div></div><b>33</b></div>
+        <div class="bar"><span>After headcount 10→8</span><div class="track"><div class="fill" style="width:74%"></div></div><b>24.4</b></div>
+      </div>
+      <p class="note">+72% workload, with output sustained after two people left.</p>
+    </div>
+    <div class="card">
+      <h4>⏱️ Time from first listing to delivery</h4>
+      <table class="speed">
+        <tr><th>Deliverable</th><th style="text-align:right">Time</th></tr>
+        <tr><td>AI specification builder, phase 2</td><td>~2 wks</td></tr>
+        <tr><td>Factory TV production dashboard</td><td>~3 wks</td></tr>
+        <tr><td>AI colour matching (full stack)</td><td>~3 wks</td></tr>
+        <tr><td>AI inventory planner, phase 1</td><td>~6 wks</td></tr>
+        <tr><td>AI PO processor, phase 2</td><td>~7 wks</td></tr>
+        <tr><td>Electronic delivery orders with SAP</td><td>~9 wks</td></tr>
+        <tr><td>Digital signage workflow, design → UAT (6 people)</td><td>~14 wks</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3 class="sub">How I lead</h3>
+  <div class="principles">
+    <div class="card"><h4>Shared ownership, no single point of failure</h4><p>Every project has a named owner, plus a pair or planned handover. I set up joint ownership on key projects, cross-skilled people into new areas, and moved work between people when it helped delivery. When two developers left in June 2026, nothing stalled.</p></div>
+    <div class="card"><h4>Own it end to end</h4><p>Each developer owns their work from requirement to deployment, with a target date and a % status they report themselves. Owners speak to the business directly instead of waiting on hand-offs.</p></div>
+    <div class="card"><h4>Protect the team's capacity</h4><p>I manage stakeholder expectations so the team isn't overloaded, plan timelines so nobody sits idle (people between projects get improvement work), and use the minutes to show that delays came from changing requirements, not from capacity.</p></div>
+    <div class="card"><h4>Lead from the code</h4><p>I gather requirements, design the architecture and build the hard parts, such as SAP RFC design, the AI pipelines and the servers. That lets me set realistic plans and unblock people quickly.</p></div>
+  </div>
+
+  <h3 class="sub">Growing people</h3>
+  <div class="grid3">
+    <div class="card"><h4>Frontend → full-stack owner</h4><p>Moved a frontend developer onto end-to-end delivery. He gathered requirements himself and shipped an AI product's two phases two weeks apart, then a procurement (PR/PO) module with its backend.</p></div>
+    <div class="card"><h4>Generalist → backend &amp; AI developer</h4><p>Gave a mixed-role developer full backend ownership: logistics and partner APIs, a Laravel migration, and an AI workflow integration (Dify).</p></div>
+    <div class="card"><h4>An AI-native team</h4><p>Introduced and taught Cursor, Copilot, Claude Code skills, Figma Make and Dify. Team productivity rose 50%+, and mock-ups and UI kits now take days instead of weeks.</p></div>
+  </div>
+
+  <h3 class="sub">Planning &amp; operating rhythm</h3>
+  <div class="grid3">
+    <div class="card"><h4>Delivery framework</h4><ul><li>I wrote the team's resource-management framework</li><li>Agile SDLC: design 1–2 wks, build 2–12 wks, QA 2–3 wks</li><li>70:30 split between new development and maintenance</li><li>Each discipline estimates its own work, with buffers and a risk review</li></ul></div>
+    <div class="card"><h4>Cadence &amp; tracking</h4><ul><li>Fortnightly operations meeting with minutes (28 in 13 months)</li><li>Weekly planning, monthly team review</li><li>Every item has an owner, date and % status</li><li>Jira keys carried through branches, commits and PRs</li></ul></div>
+    <div class="card"><h4>Incidents &amp; support</h4><ul><li>P0–P3 priorities: P0 immediately, P1 within 24h</li><li>On-call rotation and impact assessment before moving people</li><li>A dedicated support role and AI bots for first-line diagnosis</li></ul></div>
+  </div>
+
+  <h3 class="sub">Engineering practices I introduced</h3>
+  <div class="chips">
+    <span class="chip">Shared build tools &amp; automated deploys</span>
+    <span class="chip">Version-bump + backup/restore releases</span>
+    <span class="chip">Module-level API versioning</span>
+    <span class="chip">CI with secret scanning &amp; 600+ tests</span>
+    <span class="chip">Firebase App Distribution (no more APKs over chat)</span>
+    <span class="chip">CRA → Rsbuild, NX monorepos</span>
+    <span class="chip">Microsoft Clarity UX recordings</span>
+    <span class="chip">Figma design system across 6 apps</span>
+    <span class="chip">Configurable AI workflow logic (Dify) to cut re-work</span>
+    <span class="chip">Micro-frontend PoCs</span>
+  </div>
+
+  <h3 class="sub">Across the business</h3>
+  <div class="grid2">
+    <div class="card"><h4>🤝 Stakeholders I work with</h4><p>Customer Experience (solution owners) · Sales leadership (sponsor of the AI PO processor) · Supply chain &amp; planners · Manufacturing plants · Marketing · HR · Finance · the SAP team · the group data-science team.</p></div>
+    <div class="card"><h4>🌏 Regional &amp; vendor scope</h4><p>Rollouts for sister companies in Singapore, Indonesia and Turkey, plus Kazakhstan, Egypt, Thailand and Bangladesh. I manage external vendors (AI/data-science, ABAP, tinting-software) and took over two stalled vendor projects and delivered them.</p></div>
+    <div class="card"><h4>🛡️ Governance</h4><p>Ran the 2026 Linux security audit, led the critical-vulnerability response (198 containers patched in 2 days), replaced shared admin passwords with per-user rotating codes, and set guardrails and data-privacy rules for AI.</p></div>
+    <div class="card"><h4>🪜 My own growth</h4><p>Senior developer (2018) → Assistant Manager (2021) → Manager (2023). Training: Leadership Excellence, Achievement &amp; Dynamism (2023). Next: AI roadmap ownership, project management certification and budget (Capex/Opex) planning.</p></div>
+  </div>
+</div></section>
+
+<!-- PLATFORM -->
+<section id="platform"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">03 / Server-side platforms</div>
+    <div><h2>One blueprint, 35+ products, ten countries.</h2>
+    <p>Since 2018 I've helped build, and now lead, the company's digital ecosystem: more than 35 products for sales reps, dealers, painters, contractors, suppliers, drivers, factories and staff. Many run in several countries and sister companies. My main contribution is the standard every product is built on.</p></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><h4>📦 Shared libraries in 79 services</h4><p>My open-source PHP packages (response envelope, per-country DB routing, JWT, request signing, multi-provider push) are dependencies of 79 microservices across every product.</p><span class="tag">Laravel / Lumen</span></div>
+    <div class="card"><h4>🧱 Service templates</h4><p>I wrote the base templates every product starts from: an auth service, a common service and domain services behind an nginx gateway. Lumen templates came first (2020); FastAPI templates with JWKS and multi-DB support followed in 2026.</p><span class="tag">Microservices</span></div>
+    <div class="card"><h4>🌏 Multi-country by design</h4><p>Each country gets its own database, chosen from the URL, so the same code serves up to 10 countries and sister companies.</p><span class="tag">Data isolation</span></div>
+  </div>
+
+  <article class="project" style="margin-top:20px">
+    <div class="shot" data-full="assets/img/web-report.webp"><img src="assets/img/web-report.webp" alt="Sales-force web report (data blurred)"></div>
+    <div>
+      <h3>Sales-force platform in 10 countries</h3>
+      <div class="tagrow"><span class="tag role">Core backend author</span><span class="tag">19 microservices</span><span class="tag">MariaDB + MongoDB</span></div>
+      <p>The sales team's main tool covers GPS/QR attendance, visits, orders, SAP reports, collections, commission and campaigns. I wrote most of the attendance, SAP-report, auth, commission and payment-collection services.</p>
+      <div class="kpis">
+        <div class="kpi"><b>40→8 min</b><span>campaign calculation (Parquet + OLAP + CTEs)</span></div>
+        <div class="kpi"><b>30→5 min</b><span>delivery-module refresh, rebuilt on raw SAP data</span></div>
+      </div>
+    </div>
+  </article>
+
+  <h3 class="sub" style="margin-top:28px">The product catalogue</h3>
+  <p style="max-width:760px;color:var(--ink-2);margin:0 0 18px">Everything below went live, built by me or by the team I lead. I describe each by what it does rather than its internal name.</p>
+  <div class="grid3">
+    <div class="card"><h4>🤝 Customer &amp; sales apps</h4><ul>
+      <li>Sales-force platform: web + mobile, 10 countries</li>
+      <li>Dealer self-service portal &amp; app</li>
+      <li>Painter loyalty app &amp; web portal</li>
+      <li>Construction-project CRM</li>
+      <li>Outlet survey app (with an offline native Android version)</li>
+      <li>Marine coatings CRM: vessels, quotes, warranty</li>
+      <li>Campaign &amp; achievement engine for sales and dealers</li>
+      <li>App launcher portal for the whole ecosystem</li>
+    </ul></div>
+    <div class="card"><h4>🏭 Supply chain &amp; operations</h4><ul>
+      <li>Logistics: loading bays, transit, driver app, TV bay displays</li>
+      <li>Electronic delivery orders with SAP</li>
+      <li>Supplier portal: purchase orders and signboard workflow</li>
+      <li>Operations, production &amp; safety: HSE, complaints, red stock</li>
+      <li>Production TV dashboards fed from SAP</li>
+      <li>Digital signage network with managed Android players</li>
+      <li>Tinting-machine software integration (with a European vendor)</li>
+      <li>Paint-formula management for a sister company</li>
+    </ul></div>
+    <div class="card"><h4>🧩 Platform, data &amp; corporate</h4><ul>
+      <li>Group single sign-on, about 20k users</li>
+      <li>SAP integration hub: ~60 RFCs, 8 countries</li>
+      <li>Data pipelines (~37 Airflow DAGs) and product data sync</li>
+      <li>Business-intelligence portal and self-hosted Superset</li>
+      <li>e-Invoicing to tax authorities in Malaysia and Pakistan</li>
+      <li>Digital asset platform in 4 countries</li>
+      <li>Employee intranet: web + mobile</li>
+      <li>Rotating master-password service</li>
+    </ul></div>
+    <div class="card"><h4>🤖 AI products</h4><ul>
+      <li>AI purchase-order processor</li>
+      <li>AI inventory planner</li>
+      <li>AI specification builder</li>
+      <li>AI colour matching</li>
+      <li>Delivery-order verification (OCR)</li>
+      <li>Certificate-of-analysis extraction</li>
+      <li>Agents: debug bots, WhatsApp support, delivery pipeline</li>
+    </ul><p style="margin-top:8px">Details in <a href="#ai">section 01</a>.</p></div>
+    <div class="card"><h4>🌐 Brand websites</h4><ul>
+      <li>Colour-scheme visualiser website</li>
+      <li>Brand and sister-brand websites (WordPress)</li>
+      <li>Country websites hosted and secured by my team</li>
+    </ul></div>
+    <div class="card"><h4>📏 How they hang together</h4><p>All of them share the same building blocks: one sign-on, one SAP hub, the same service templates and libraries, and one release process. A new country or product starts from a working base, not from zero.</p></div>
+  </div>
+</div></section>
+
+<!-- MOBILE -->
+<section id="mobile"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">04 / Mobile</div>
+    <div><h2>Five React Native apps, three app stores.</h2>
+    <p>I lead the mobile team and own architecture and release management for apps used by sales reps, dealers, painters, drivers and outlet surveyors. Each ships to the App Store, Google Play and <strong>Huawei AppGallery</strong>, with separate staging, UAT and production builds.</p></div>
+  </div>
+  <div class="phones">
+    <figure><img src="assets/img/m-home.webp" alt="Sales app home"><figcaption>Home &amp; check-in</figcaption></figure>
+    <figure><img src="assets/img/m-checkin.webp" alt="GPS check-in"><figcaption>GPS check-in</figcaption></figure>
+    <figure><img src="assets/img/m-schedule.webp" alt="Schedule"><figcaption>Schedule</figcaption></figure>
+    <figure><img src="assets/img/m-leave.webp" alt="Leave"><figcaption>Leave</figcaption></figure>
+    <figure><img src="assets/img/m-commission.webp" alt="Commission"><figcaption>Commission</figcaption></figure>
+  </div>
+  <div class="grid3">
+    <div class="card"><h4>Release engineering</h4><p>Fastlane lanes to TestFlight, the App Store, Play and AppGallery; Firebase App Distribution for testers; Sentry and Microsoft Clarity for monitoring.</p></div>
+    <div class="card"><h4>Kept current</h4><p>Upgraded React Native from 0.60 to 0.77, adding TypeScript, Vision Camera and MMKV. Moved builds to Rsbuild and NX, and prototyped micro-frontends.</p></div>
+    <div class="card"><h4>Kiosk &amp; signage</h4><p>Android TV bay displays, Android MDM device-owner kiosks, a digital signage platform and an Electron signage player.</p></div>
+  </div>
+  <article class="project" style="margin-top:20px">
+    <div class="shot" data-full="assets/img/ui-kit.webp"><img src="assets/img/ui-kit.webp" alt="UI kit documentation"></div>
+    <div><h3>One design system, web + native</h3><p>A shared UI kit (React, Tailwind, React Native) with tokens and documented components. It replaced Adobe XD with Figma across 6 apps, so designers and developers work from the same parts.</p></div>
+  </article>
+</div></section>
+
+<!-- INFRA -->
+<section id="infra"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">05 / Integration, data &amp; infrastructure</div>
+    <div><h2>SAP in, cloud under, security around.</h2></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h4>🔗 SAP ECC integration</h4><p>SAP integration across 7 countries: a REST gateway over about 60 mostly custom RFCs (documents, POs, process orders, warehouse), custom ABAP reports, PyRFC pipelines and an SAP MCP server for AI agents.</p></div>
+    <div class="card"><h4>🌊 Data platform</h4><p>About 37 production Apache Airflow DAGs (I wrote most of them) feeding 6 apps and BI. Upgraded Airflow 2 to 3. Replaced Power BI with self-hosted Apache Superset (26 dashboards).</p></div>
+    <div class="card"><h4>☁️ Cloud migration</h4><p>Leading a rebuild of the server estate on Alibaba Cloud: a multi-account landing zone, Terraform and Ansible, and per-step rollback plans. The sign-on cutover for about 20k users took about 1 minute of downtime.</p></div>
+    <div class="card"><h4>🛡️ Security</h4><p>Critical PHP vulnerability: patched 198 containers and 32 servers in 2 days. Wrote the 2026 Linux security audit tooling (32 servers) and rolled out the fixes. Proxy config generated from code covers 168 hostnames.</p></div>
+  </div>
+  <p class="note">Also integrated: Active Directory/LDAP and ADFS, Malaysia LHDN MyInvois and Pakistan FBR e-invoicing, WhatsApp, Lark, Jira/Bitbucket/Notion, OneSignal and Firebase, and HR APIs.</p>
+</div></section>
+
+<!-- RESEARCH -->
+<section id="research"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">06 / Research &amp; side builds</div>
+    <div><h2>Where new ideas get tested first.</h2>
+    <p>Most of my production work starts as a small experiment. These are my R&amp;D builds and tools; several later became team standards.</p></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><span class="yr">2026 · AI</span><h4>🎙️ Malaysian speech-to-text</h4><p>Self-hosted transcription using a Malaysian fine-tune of Whisper large-v3, with a browser UI and GPU containers. The components were built in parallel by a multi-agent orchestrator I wrote on the Anthropic SDK.</p></div>
+    <div class="card"><span class="yr">2026 · AI</span><h4>📊 LLM load tester</h4><p>Stress-tests any OpenAI-compatible endpoint (vLLM, LiteLLM, Ollama) to find how many concurrent users it can serve quickly and correctly, and produces a report you can hand to management.</p></div>
+    <div class="card"><span class="yr">2026 · AI tooling</span><h4>🧩 MCP manager</h4><p>A desktop tool to turn MCP servers on and off and keep them in sync across Cursor, Claude Code and Claude Desktop.</p></div>
+    <div class="card"><span class="yr">2026 · AI</span><h4>🔬 OCR &amp; document-AI evaluation</h4><p>Benchmarked OCR engines and vision models on real purchase orders and delivery orders before choosing the production stack. Also an MCP chat harness for testing agent tool-calling.</p></div>
+    <div class="card"><span class="yr">2026 · AI</span><h4>🏷️ Product synonym enrichment</h4><p>Used an LLM to generate synonyms and aliases for hundreds of product names, which improved order matching.</p></div>
+    <div class="card"><span class="yr">2026 · Security</span><h4>🔍 Linux security collector</h4><p>A read-only script that collects security configuration from RHEL, Ubuntu and SUSE servers to support audits and risk-ranked fixes.</p></div>
+    <div class="card"><span class="yr">2025 · DevOps</span><h4>🐳 Docker authorization plugin</h4><p>A Go plugin that labels every new container with the user who created it, for accountability on shared hosts.</p></div>
+    <div class="card"><span class="yr">2023–25 · Frontend</span><h4>🧱 Micro-frontends</h4><p>Proofs of concept with Webpack Module Federation for web and Re.pack for React Native, which led to the team's micro-frontend templates.</p></div>
+    <div class="card"><span class="yr">2024–26 · Edge</span><h4>📺 Signage player R&amp;D</h4><p>Raspberry Pi 5 signage player images, an Electron player with auto-update, and Android TV and Tizen experiments for in-store and factory screens.</p></div>
+    <div class="card"><span class="yr">2026 · Automation</span><h4>📨 Legacy integration tools</h4><p>A Lotus/HCL Notes mail reader with a web UI, and a Playwright scraper that exports Microsoft Teams chats to Excel.</p></div>
+    <div class="card"><span class="yr">2026 · Ops</span><h4>🩺 Performance investigations</h4><p>Root-cause reports, such as the slowdown on a server hosting about 70 containers for 10 countries, which came down to missing database indexes.</p></div>
+    <div class="card"><span class="yr">Ongoing · Homelab</span><h4>🏠 Homelab</h4><p>Self-hosted media and network services over Tailscale, plus Android device customisation. It's where I try out infrastructure ideas.</p></div>
+  </div>
+</div></section>
+
+<!-- FREELANCE -->
+<section id="freelance"><div class="wrap">
+  <div class="sec-head">
+    <div class="num mono">07 / Freelance &amp; open source</div>
+    <div><h2>Building for clients since 2019.</h2>
+    <p>Outside my day job I've delivered products end to end for clients: scoping, building, deploying and running them.</p></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><span class="yr">2020 — present</span><h4>🏨 Hotel booking platform</h4><p>Booking platform connected to multiple suppliers, rebuilt three times as it grew (Express + PostgreSQL → AdonisJS → Express + MongoDB). Stripe payments, Google and Facebook sign-in, automated PDF invoices, and a React admin.</p></div>
+    <div class="card"><span class="yr">2020 — present</span><h4>🏸 Sports media web operations</h4><p>WordPress development, hosting and incident response for regional sports federations and a sports media network. Includes traffic reporting, data migration and nginx/cPanel troubleshooting.</p></div>
+    <div class="card"><span class="yr">2021 — 2024</span><h4>🎉 Consumer &amp; SME event apps</h4><p>Consumer and merchant React Native apps with events, promotions, maps (Google and Huawei HMS), OTP and Apple sign-in. The merchant app was later rewritten in TypeScript.</p></div>
+    <div class="card"><span class="yr">2020 — 2021</span><h4>💳 Fintech BNPL app</h4><p>React Native work on a buy-now-pay-later app, delivered through a digital agency.</p></div>
+    <div class="card"><span class="yr">2019 — 2020</span><h4>🧾 Warranty management system</h4><p>Laravel admin system for product warranty registration and claims, built on my own open-source packages.</p></div>
+    <div class="card"><span class="yr">2020 — present</span><h4>📦 Open-source packages</h4><p>Laravel and Lumen packages for API responses, per-country database routing, JWT, request signing and multi-provider notifications. They run in 79 production microservices. Also React Native helpers.</p></div>
+  </div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="experience"><div class="wrap">
+  <div class="sec-head"><div class="num mono">08 / Experience</div><div><h2>Where I've been.</h2></div></div>
+  <div class="tl">
+    <div class="item"><div class="when">2023 — present</div><h4>Manager, Software Development (Web/Mobile) · Nippon Paint Malaysia</h4><p>Lead the team and the company's AI program; own platform architecture, SAP integration, cloud and security.</p></div>
+    <div class="item"><div class="when">2021 — 2022</div><h4>Assistant Manager, Software Development · Nippon Paint Malaysia</h4><p>Led a team of 5; standardised the microservice blueprint and shared libraries; launched the mobile app suite.</p></div>
+    <div class="item"><div class="when">2018 — 2020</div><h4>Senior Web / Mobile Developer · Nippon Paint Malaysia</h4><p>Core backend developer for the sales-force, outlet-survey and project-CRM platforms, and the first shared services.</p></div>
+    <div class="item"><div class="when">2016 — 2018</div><h4>Senior PHP Developer · GetDoc (Jireh Group), Kuala Lumpur</h4><p>Full-stack development on healthcare platforms.</p></div>
+    <div class="item"><div class="when">2015 — 2016</div><h4>Field Service Engineer · AFA Technologies, Melaka</h4><p>On-site installation, diagnostics and maintenance.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:10px">
+    <div class="card"><h4>🎓 Education</h4><p>B.Eng (Hons) Mechanical Engineering, Universiti Tenaga Nasional (UNITEN), 2015.</p></div>
+    <div class="card"><h4>📚 Training</h4><p>Leadership Excellence, Achievement &amp; Dynamism (2023) · MongoDB (2023) · Python &amp; Django (2021) · React Native (2020).</p></div>
+  </div>
+</div></section>
+
+<!-- SKILLS -->
+<section><div class="wrap">
+  <div class="sec-head"><div class="num mono">09 / Toolbox</div><div><h2>What I work with.</h2></div></div>
+  <div class="skills">
+    <div><h5>Leadership</h5><p>Team building &amp; mentoring, Agile delivery, capacity planning, stakeholder &amp; vendor management, regional rollouts, IT governance</p></div>
+    <div><h5>AI</h5><p>LLM apps &amp; agents, MCP, RAG and embeddings, OCR, vLLM, LiteLLM, Qwen, Gemma, Claude, Gemini, Dify, fine-tuning, evals &amp; replay testing</p></div>
+    <div><h5>Engineering</h5><p>PHP (Laravel, Lumen), Python (FastAPI), Node.js, React, Next.js, React Native, TypeScript, microservices, OAuth2/OIDC</p></div>
+    <div><h5>Data, cloud &amp; integration</h5><p>SAP ECC (RFC/BAPI/ABAP), Airflow, Superset, PostgreSQL, MariaDB, MongoDB, Redis, Docker, Nginx, Terraform, Ansible, Alibaba Cloud, AWS</p></div>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <h2>Let's talk.</h2>
+  <p style="color:var(--ink-2);max-width:60ch">I'm looking for roles leading AI, engineering and digital product teams, in Kuala Lumpur or remote.</p>
+  <div class="contact">
+    <a class="btn primary" href="mailto:karunais1392@gmail.com">✉️ karunais1392@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/karunaiswaran-sivaguru/">LinkedIn</a>
+    <a class="btn" href="https://github.com/karunais13">GitHub</a>
+    <a class="btn" href="assets/Karunaiswaran-Sivaguru-Resume.pdf" download>Download CV</a>
+  </div>
+  <p class="note">Screenshots are from internal systems. Names, customer data, product branding and logos are blurred, and internal application names are left out. Figures are rounded. © 2026 Karunaiswaran Sivaguru.</p>
+</div></footer>
+
+<div id="lb" role="dialog" aria-label="Image preview"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('.shot img,.phones img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.closest('.shot')?.dataset.full||i.src;lbi.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
